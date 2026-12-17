@@ -7,7 +7,7 @@
   "mcversion": "${minecraft_version}",
   "url": "",
   "updateUrl": "",
-  "authorList": ["kimoVoid"],
+  "authorList": ["kimoVoid", "dfdvdsf"],
   "credits": "masa, for creating MiniHUD",
   "logoFile": "assets/microhud/icon.png",
   "screenshots": [],
