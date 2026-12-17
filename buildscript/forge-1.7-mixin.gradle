@@ -24,13 +24,13 @@ dependencies {
     }
 }
 
-ext.outRefMapFile = "${tasks.compileJava.temporaryDir}/${project.modid}.mixin.refmap.json"
+ext.outRefMapFile = "${tasks.compileJava.temporaryDir}/mixins.${project.modid}.refmap.json"
 
 jar {
     archiveName = "MicroHUD-1.7.10.jar"
     manifest {
         attributes (
-            'MixinConfigs': "${project.modid}.mixin.json",
+            'MixinConfigs': "mixins.${project.modid}.json",
             'TweakClass': 'org.spongepowered.asm.launch.MixinTweaker',
             'TweakOrder': 0,
             
