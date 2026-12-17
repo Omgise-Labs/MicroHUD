@@ -8,10 +8,6 @@ repositories {
 
 def embedMixin = !project.hasProperty("nomixin");
 
-if(!embedMixin){
-    project.version += "+nomixin"
-}
-
 dependencies {
     if(embedMixin){
         embed('org.spongepowered:mixin:0.7.11-SNAPSHOT'){
@@ -27,7 +23,7 @@ dependencies {
 ext.outRefMapFile = "${tasks.compileJava.temporaryDir}/mixins.${project.modid}.refmap.json"
 
 jar {
-    archiveName = "MicroHUD-1.7.10.jar"
+    archiveName = "MicroHUD-${project.version}.jar"
     manifest {
         attributes (
             'MixinConfigs': "mixins.${project.modid}.json",
